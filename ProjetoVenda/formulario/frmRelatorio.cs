@@ -32,9 +32,17 @@ namespace ProjetoVenda.formulario
                 var documento = relatorio.gerarRelatorioMensal(lista);
                 relatorio.salvarPdf(documento);
             }
-            catch (Exception ex) {
+            catch (Exception ex)
+            {
                 MessageBox.Show("Data invalida");
             }
+        }
+
+        private void frmRelatorio_Load(object sender, EventArgs e)
+        {
+            DateTime hoje = DateTime.Now;
+            this.lblAno.Text = $"{hoje.Year}";
+            this.lblMes.Text = $"{hoje.Month}";
         }
     }
 }

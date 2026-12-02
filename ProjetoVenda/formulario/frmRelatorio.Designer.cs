@@ -66,7 +66,8 @@
             Controls.Add(lblMes);
             Controls.Add(btnGerarRelatorio);
             Name = "frmRelatorio";
-            Text = "frmRelatorio";
+            Text = "Relatório Mensal";
+            Load += frmRelatorio_Load;
             ResumeLayout(false);
             PerformLayout();
         }

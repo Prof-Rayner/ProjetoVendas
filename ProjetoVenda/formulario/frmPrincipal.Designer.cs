@@ -154,7 +154,7 @@
             // btnRelatorio
             // 
             btnRelatorio.Font = new Font("Segoe UI", 16F);
-            btnRelatorio.Image = Properties.Resources.funcionariopng_32x32;
+            btnRelatorio.Image = (Image)resources.GetObject("btnRelatorio.Image");
             btnRelatorio.Location = new Point(3, 242);
             btnRelatorio.Name = "btnRelatorio";
             btnRelatorio.Size = new Size(133, 72);
@@ -192,7 +192,7 @@
             lblTitulo.Name = "lblTitulo";
             lblTitulo.Size = new Size(762, 80);
             lblTitulo.TabIndex = 0;
-            lblTitulo.Text = "Titulo da Tela";
+            lblTitulo.Text = "Home";
             lblTitulo.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // painelPrincipal
